@@ -96,19 +96,19 @@
     "url": "https://stats.darkstardev.us/api/heartbeat",
     "icon": "https://icons.duckduckgo.com/ip3/stats.darkstardev.us.ico",
     "slug": "analytics",
-    "status": "degraded",
-    "uptime": "99.68%",
-    "uptimeDay": "89.25%",
-    "uptimeWeek": "98.46%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.68%",
-    "time": 786,
-    "timeDay": 19746,
-    "timeWeek": 3058,
-    "timeMonth": 954,
-    "timeYear": 786,
+    "status": "up",
+    "uptime": "98.51%",
+    "uptimeDay": "49.56%",
+    "uptimeWeek": "92.79%",
+    "uptimeMonth": "98.34%",
+    "uptimeYear": "98.51%",
+    "time": 775,
+    "timeDay": 10001,
+    "timeWeek": 2708,
+    "timeMonth": 931,
+    "timeYear": 775,
     "dailyMinutesDown": {
-      "2026-12-01": 155
+      "2026-12-01": 726
     }
   },
   {
