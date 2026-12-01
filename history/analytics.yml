@@ -1,7 +1,7 @@
 url: https://stats.darkstardev.us/api/heartbeat
-status: degraded
-code: 522
-responseTime: 19746
-lastUpdated: 2026-12-01T11:21:09.231Z
+status: up
+code: 200
+responseTime: 256
+lastUpdated: 2026-12-01T23:27:25.769Z
 startTime: 2026-10-29T02:23:02.305Z
 generator: Upptime <https://github.com/upptime/upptime>
