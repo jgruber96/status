@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 195,
-    "timeDay": 156,
-    "timeWeek": 196,
+    "timeDay": 159,
+    "timeWeek": 186,
     "timeMonth": 209,
     "timeYear": 195,
     "dailyMinutesDown": {}
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 218,
-    "timeDay": 175,
-    "timeWeek": 206,
-    "timeMonth": 218,
-    "timeYear": 218,
+    "time": 217,
+    "timeDay": 168,
+    "timeWeek": 193,
+    "timeMonth": 217,
+    "timeYear": 217,
     "dailyMinutesDown": {
       "2026-10-29": 19
     }
@@ -49,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 207,
-    "timeDay": 169,
-    "timeWeek": 194,
-    "timeMonth": 203,
+    "timeDay": 180,
+    "timeWeek": 187,
+    "timeMonth": 204,
     "timeYear": 207,
     "dailyMinutesDown": {}
   },
@@ -66,11 +66,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 209,
-    "timeDay": 168,
-    "timeWeek": 196,
+    "time": 208,
+    "timeDay": 163,
+    "timeWeek": 184,
     "timeMonth": 205,
-    "timeYear": 209,
+    "timeYear": 208,
     "dailyMinutesDown": {}
   },
   {
@@ -84,11 +84,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 205,
-    "timeDay": 142,
-    "timeWeek": 188,
+    "time": 204,
+    "timeDay": 147,
+    "timeWeek": 178,
     "timeMonth": 202,
-    "timeYear": 205,
+    "timeYear": 204,
     "dailyMinutesDown": {}
   },
   {
@@ -97,16 +97,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/stats.darkstardev.us.ico",
     "slug": "analytics",
     "status": "up",
-    "uptime": "98.59%",
+    "uptime": "98.62%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "92.79%",
     "uptimeMonth": "98.34%",
-    "uptimeYear": "98.59%",
-    "time": 756,
-    "timeDay": 277,
-    "timeWeek": 2706,
-    "timeMonth": 942,
-    "timeYear": 756,
+    "uptimeYear": "98.62%",
+    "time": 745,
+    "timeDay": 241,
+    "timeWeek": 2696,
+    "timeMonth": 932,
+    "timeYear": 745,
     "dailyMinutesDown": {
       "2026-12-01": 726
     }
@@ -122,11 +122,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 216,
-    "timeDay": 172,
-    "timeWeek": 204,
+    "time": 215,
+    "timeDay": 180,
+    "timeWeek": 195,
     "timeMonth": 216,
-    "timeYear": 216,
+    "timeYear": 215,
     "dailyMinutesDown": {}
   }
 ]
